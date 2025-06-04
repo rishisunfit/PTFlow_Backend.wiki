@@ -17,7 +17,7 @@
 - Supabase handles authentication (email/pwd and/or OAuth) and authorisation (via JWT + RLS)
 - Users login to the system with their specific role (system admins / coaches / clients)
 - Coaches have one or more coach roles, can belong to coach teams as one or more of those roles
-- Users can be in one or more client groups
+- Clients can be in one or more client groups, and can have one or more coaches
 - The system has a collection of programs, workouts, and exercises, and each of them can belong to the system, a coach/coach-team, or a client. Each of these can serve as templates for creating new ones.
 - A workout is an ordered list of exercises
 - A program is an ordered list of workouts
