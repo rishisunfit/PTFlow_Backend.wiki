@@ -3,11 +3,13 @@
 ## Entities
 
 - [Users](Entity-User)
-- [System Administrators](Entity-Admin)
-- [Coaches](Entity-Coach)
-- [Clients](Entity-Client)
+  - [System Administrators](Entity-Admin)
+  - [Coaches](Entity-Coach)
+  - [Clients](Entity-Client)
 - [Coach Teams](Entity-Team)
+  - [Coach Teams Members](Entity-Team-Member)
 - [Client Groups](Entity-Group)
+  - [Client Groups Members](Entity-Group-Member)
 - [Exercises](Entity-Exercise)
 - [Workouts](Entity-Workout)
 - [Programs](Entity-Program)
