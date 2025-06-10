@@ -2,7 +2,7 @@
 
 ## Entities
 
-- [Users](Entity-User)
+- [Users](Entity-User) (Role-based)
   - [System Administrators](Entity-Admin)
   - [Coaches](Entity-Coach)
   - [Clients](Entity-Client)
@@ -13,6 +13,9 @@
 - [Exercises](Entity-Exercise)
 - [Workouts](Entity-Workout)
 - [Programs](Entity-Program)
+- [Subscription](Entity-Subscription)
+- [Chatrooms](Entity-Chatroom)
+- [Messages](Entity-Message)
 
 ## Relationships overview
 
