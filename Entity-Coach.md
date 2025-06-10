@@ -12,7 +12,7 @@ Each team membership is defined with one or more coach roles, so roles are not f
 
 ## Coach Teams
 
-Coaches can (belong)(Entity-Team-Member) to [teams](Entity-Team), e.g. multi-coach businesses or organisations, and can belong to multiple teams, e.g. freelance coaches supporting different orgs. Each team member will exercise one or more roles in the team, not necessarily the coach's primary role.
+Coaches can [belong](Entity-Team-Member) to [teams](Entity-Team), e.g. multi-coach businesses or organisations, and can belong to multiple teams, e.g. freelance coaches supporting different orgs. Each team member will exercise one or more roles in the team, not necessarily the coach's primary role.
 
 [Client groups](Entity-Group) are assigned to Coach Teams. A coach may be the sole member of a Team, in order to have client groups.
 
