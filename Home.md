@@ -5,6 +5,7 @@
 - [Users](Entity-User) (Role-based)
   - [System Administrators](Entity-Admin)
   - [Coaches](Entity-Coach)
+    - [Invitations](Entity-Invitation)
   - [Clients](Entity-Client)
 - [Coach Teams](Entity-Team)
   - [Coach Team Members](Entity-Team-Member)
